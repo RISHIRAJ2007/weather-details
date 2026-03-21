@@ -164,8 +164,6 @@ document.getElementById("consoleLog").innerHTML+=text+"<br>";
 
 function saveHistory(city){
 
-/* नई city आए तो पुरानी history हट जाएगी */
-
 localStorage.setItem("history", JSON.stringify([city]));
 
 renderHistory();
